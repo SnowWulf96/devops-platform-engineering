@@ -1,0 +1,10 @@
+{
+  "slug": "devops-platform-engineering",
+  "lessons": 36,
+  "modules": 9,
+  "nodeTests": 8,
+  "executionChecks": 152,
+  "sourceHash": "8b56585a204c20c2f59e0bf2eed2449601ce17e3dfc789ed7af4fa3d8ed69988",
+  "status": "passed",
+  "runtime": "Pyodide 0.27.7"
+}
